@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "omni": {
+      "name": "Omni",
+      "package": "aisdk:@ai-sdk/openai",
+      "env": ["OMNI_API_KEY"],
+      "settings": {
+        "baseURL": "https://sub.omniai.cc/v1"
+      },
+      "models": {
+        "gpt-6.3-astra": {
+          "name": "gpt-6.3-astra"
+        }
+      }
+    }
+  },
+  "model": "omni/gpt-6.3-astra"
+}

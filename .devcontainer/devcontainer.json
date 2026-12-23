@@ -1,0 +1,10 @@
+{
+  "name": "OfficeCLI",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:2-10.0-noble",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "24"
+    }
+  },
+  "postCreateCommand": "npm install --global @opencode/cli@2.6.7"
+}
